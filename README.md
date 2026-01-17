@@ -1,4 +1,3 @@
-# qui5 (amsquiz)
 
 ## Overview
 This project solves a coding problem on an array of non-negative integers.
