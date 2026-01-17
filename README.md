@@ -20,7 +20,7 @@ For `numbers = [3, 3, 5, 2, 3]`:
 - Leftmost non-zero is `2`. Subtract from `[2,2,3]` -> array becomes `[0,0,0,0,1]`, answer += 2
 - Leftmost non-zero is `1`. Subtract from `[1]` -> array becomes `[0,0,0,0,0]`, answer += 1
 
-Final answer = `3 + 2 + 1 = 6`
+So, the Final answer = `3 + 2 + 1 = 6`
 
 ---
 
